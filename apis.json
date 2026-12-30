@@ -1,0 +1,22 @@
+[
+  {
+    "name": "weather",
+    "function": "Look up a forecast by city",
+    "base_url": "https://weather.example.com/v1",
+    "auth_header": "X-API-Key",
+    "auth_format": "{key}",
+    "allowed_methods": ["GET"],
+    "allowed_paths": ["forecast"],
+    "daily_limit": 100
+  },
+  {
+    "name": "writer",
+    "function": "Generate text from a JSON prompt",
+    "base_url": "https://writer.example.org",
+    "auth_header": "Authorization",
+    "auth_format": "Bearer {key}",
+    "allowed_methods": ["POST"],
+    "allowed_paths": ["v1/generate"],
+    "daily_limit": 25
+  }
+]

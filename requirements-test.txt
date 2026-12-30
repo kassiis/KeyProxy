@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8
+trustme>=1
+httpx2>=2
