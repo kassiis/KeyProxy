@@ -1,6 +1,12 @@
-# KeyProxy for Windows
+# KeyProxy
 
 KeyProxy lets a local agent call selected HTTPS endpoints using a revocable bearer token. Run it under a separate Windows account. Anyone who can run code as that account can access its credentials. Keep the agent under your normal account, without elevated privileges or the service account password.
+
+## Can a tool use an API without getting my key?
+
+Follow a request from a local tool through the route check and quota counter to the provider. The provider key stays out of the tool’s settings.
+
+[Explore the project notebook](https://kassiis.github.io/project-portfolio/#KeyProxy)
 
 ## Install in a private directory
 
